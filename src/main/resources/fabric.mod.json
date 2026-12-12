@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kopiarka",
+  "version": "1.0.0",
+  "name": "Scoreboard Kopiarka",
+  "description": "Zapisuje widoczny scoreboard do pliku.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.kopiarka.Kopiarka"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
